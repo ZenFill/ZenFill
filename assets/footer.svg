@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="100%" role="img" aria-label="Animated Footer Wave">
+  <defs>
+    <clipPath id="rounded-footer">
+      <rect width="1200" height="100" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .footer-text {
+      font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      fill: #8B949E;
+      letter-spacing: 0.8px;
+      animation: fade-soft 4s ease-in-out infinite;
+    }
+    .w1 { animation: move-left 12s linear infinite; }
+    .w2 { animation: move-right 9s linear infinite; }
+
+    @keyframes move-left {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1200px); }
+    }
+    @keyframes move-right {
+      0% { transform: translateX(-1200px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes fade-soft {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#rounded-footer)">
+    <rect width="1200" height="100" fill="#0D1117" />
+
+    <path class="w1" fill="#1F6FEB" fill-opacity="0.22" d="M0,55 Q300,30 600,55 T1200,55 Q1500,30 1800,55 T2400,55 L2400,100 L0,100 Z" />
+
+    <path class="w2" fill="#38BDF8" fill-opacity="0.18" d="M0,65 Q300,88 600,65 T1200,65 Q1500,88 1800,65 T2400,65 L2400,100 L0,100 Z" />
+
+    <text x="600" y="34" text-anchor="middle" class="footer-text">Thanks for visiting • Let's build something great together</text>
+    <rect x="0.75" y="0.75" width="1198.5" height="98.5" rx="14" ry="14" fill="none" stroke="#30363D" stroke-width="1.5" />
+  </g>
+</svg>
