@@ -1,1 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" role="img" aria-label="Zendry Fillah Animated Header">
+  <defs>
+    
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
 
+    <radialGradient id="aurora-glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0.32" />
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="wave-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0.22" />
+    </linearGradient>
+
+    <linearGradient id="wave-grad-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#1F6FEB" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.16" />
+    </linearGradient>
+
+    <clipPath id="rounded-banner">
+      <rect width="1200" height="220" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      fill: #F7F7F7;
+      letter-spacing: 0.5px;
+    }
+    .subtitle {
+      font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 16px;
+      font-weight: 500;
+      fill: #79C0FF;
+      letter-spacing: 1px;
+    }
+    .wave-slow {
+      animation: drift-left 14s linear infinite;
+    }
+    .wave-mid {
+      animation: drift-right 10s linear infinite;
+    }
+    .wave-fast {
+      animation: drift-left 7s linear infinite;
+    }
+    .glow-pulse {
+      animation: pulse-glow 5s ease-in-out infinite;
+    }
+    .star-1 { animation: twinkle 3.2s ease-in-out infinite; }
+    .star-2 { animation: twinkle 4.5s ease-in-out 1s infinite; }
+    .star-3 { animation: twinkle 3.8s ease-in-out 2s infinite; }
+
+    @keyframes drift-left {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1200px); }
+    }
+    @keyframes drift-right {
+      0% { transform: translateX(-1200px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 0.9; }
+    }
+  </style>
+
+  <g clip-path="url(#rounded-banner)">
+    
+    <rect width="1200" height="220" fill="url(#bg-grad)" />
+    <rect width="1200" height="220" fill="url(#aurora-glow)" class="glow-pulse" />
+
+    
+    <circle cx="140" cy="52" r="2.2" fill="#38BDF8" class="star-1" />
+    <circle cx="290" cy="95" r="1.6" fill="#79C0FF" class="star-2" />
+    <circle cx="910" cy="60" r="2.4" fill="#38BDF8" class="star-3" />
+    <circle cx="1055" cy="92" r="1.8" fill="#79C0FF" class="star-1" />
+    <circle cx="780" cy="36" r="1.5" fill="#F7F7F7" class="star-2" />
+    <circle cx="420" cy="40" r="1.5" fill="#F7F7F7" class="star-3" />
+
+    
+    <path class="wave-slow" fill="url(#wave-grad-2)" d="M0,155 Q300,115 600,155 T1200,155 Q1500,115 1800,155 T2400,155 L2400,220 L0,220 Z" />
+
+    <path class="wave-mid" fill="url(#wave-grad-1)" d="M0,168 Q300,202 600,168 T1200,168 Q1500,202 1800,168 T2400,168 L2400,220 L0,220 Z" />
+
+    <path class="wave-fast" fill="#1F6FEB" fill-opacity="0.32" d="M0,182 Q300,154 600,182 T1200,182 Q1500,154 1800,182 T2400,182 L2400,220 L0,220 Z" />
+
+    
+    <text x="600" y="92" text-anchor="middle" class="title">Zendry Fillah</text>
+    <text x="600" y="128" text-anchor="middle" class="subtitle">IT Undergraduate • Software &amp; Web Developer</text>
+
+    
+    <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="16" ry="16" fill="none" stroke="#30363D" stroke-width="1.5" />
+  </g>
+</svg>
