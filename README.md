@@ -28,7 +28,9 @@
   />
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="Section Divider" />
+</p>
 
 <!-- ==================== ABOUT ME ==================== -->
 <a id="about"></a>
@@ -53,7 +55,9 @@
   </table>
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="Section Divider" />
+</p>
 
 <!-- ==================== TECH STACK ==================== -->
 <a id="tech-stack"></a>
@@ -100,7 +104,9 @@
   </table>
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="Section Divider" />
+</p>
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 <a id="github-analytics"></a>
@@ -137,7 +143,9 @@
 
 <br/>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="Section Divider" />
+</p>
 
 <!-- ==================== CONNECT WITH ME ==================== -->
 <a id="connect"></a>
