@@ -3,43 +3,104 @@
   <img src="./assets/header.svg" width="100%" alt="Zendry Fillah Animated Header" />
 </div>
 
-<p align="center">
-  Hi there! 👋 I am an undergraduate IT student with a strong passion for <b>Web Development</b>. 
-  I'm currently honing my skills in <b>Laravel</b> and <b>Python</b> while exploring new technologies to build efficient and scalable applications.
-</p>
-
-<p align="center">
-  <a href="#-tech-stack">Skills</a> •
-  <a href="#-github-stats">Stats</a> •
-  <a href="#-connect-with-me">Contact</a>
-</p>
-
----
-
-#### 🛠️ Tech Stack
-
+<!-- ==================== TYPING ANIMATION ==================== -->
 <div align="center">
-
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-  <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  
-  <br/>
-
-  <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" />
-  <img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white" />
-
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F7F7F7&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Zendry+Fillah!;IT+Undergraduate+%26+Tech+Enthusiast;Full-Stack+Web+%26+Software+Developer;Building+Clean+%26+Scalable+Solutions"
+      alt="Animated Typing Intro"
+    />
+  </a>
 </div>
 
-<br/>
+<!-- ==================== NAVIGATION & VIEWS ==================== -->
+<p align="center">
+  <a href="#about">About</a> &nbsp;•&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;•&nbsp;
+  <a href="#github-analytics">Analytics</a> &nbsp;•&nbsp;
+  <a href="#connect">Contact</a>
+</p>
+
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=ZenFill&label=Profile+Views&color=1F6FEB&style=flat-square"
+    alt="Profile Views Counter"
+  />
+</p>
 
 ---
 
-#### 📊 GitHub Stats
+<!-- ==================== ABOUT ME ==================== -->
+<a id="about"></a>
+
+<h3 align="center">👨‍💻 About Me</h3>
+
+<p align="center">
+  Hi there! 👋 I'm an <b>IT Undergraduate</b> passionate about <b>Software Engineering</b> and <b>Modern Web Development</b>.<br />
+  I focus on building clean, responsive, and scalable digital products—combining thoughtful UI/UX with reliable backend architecture.
+</p>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="left">
+        🚀 <b>Focus</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: End-to-end web apps, RESTful APIs, and interactive UI<br />
+        🌱 <b>Exploring</b> &nbsp;&nbsp;&nbsp;: Modern frameworks, system design, and cloud workflows<br />
+        🤝 <b>Open To</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Open-source projects, hackathons, and tech collaborations<br />
+        ⚡ <b>Mindset</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Clean code, maintainable architecture, and user-centered design
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
+<a id="tech-stack"></a>
+
+<h3 align="center">🛠️ Tech Stack & Tools</h3>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <sub><b>🎨 FRONTEND DEVELOPMENT</b></sub>
+        <br /><br />
+        <img
+          src="https://skillicons.dev/icons?i=html,css,js,ts,tailwind,bootstrap,react,vite&perline=4&theme=dark"
+          alt="Frontend Technologies"
+        />
+        <br /><br />
+      </td>
+      <td align="center" width="50%">
+        <sub><b>⚙️ BACKEND & DATABASE</b></sub>
+        <br /><br />
+        <img
+          src="https://skillicons.dev/icons?i=php,laravel,py,nodejs,mysql,postgres,sqlite,firebase&perline=4&theme=dark"
+          alt="Backend and Database Technologies"
+        />
+        <br /><br />
+      </td>
+    </tr>
+    <tr>
+      <td align="center" colspan="2">
+        <sub><b>🧰 TOOLS, DEVOPS & DESIGN</b></sub>
+        <br /><br />
+        <img
+          src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,docker,linux,figma&perline=8&theme=dark"
+          alt="Developer Tools and Design"
+        />
+        <br /><br />
+        <img src="https://img.shields.io/badge/Canva-161B22?style=flat-square&logo=canva&logoColor=00C4CC" alt="Canva" />
+        <img src="https://img.shields.io/badge/REST_API-161B22?style=flat-square&logo=postman&logoColor=FF6C37" alt="REST API" />
+        <img src="https://img.shields.io/badge/UI%2FUX_Design-161B22?style=flat-square&logo=figma&logoColor=F24E1E" alt="UI/UX Design" />
+        <img src="https://img.shields.io/badge/Clean_Code-161B22?style=flat-square&logo=codefactor&logoColor=58A6FF" alt="Clean Code" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 <a id="github-analytics"></a>
@@ -78,7 +139,10 @@
 
 ---
 
-#### 🤝 Connect with Me
+<!-- ==================== CONNECT WITH ME ==================== -->
+<a id="connect"></a>
+
+<h3 align="center">🤝 Connect with Me</h3>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/al-zendry-fillah-akbary-5aa5b129b">
