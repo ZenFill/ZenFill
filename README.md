@@ -1,8 +1,7 @@
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=24&pause=1000&color=F7F7F7&center=true&vCenter=true&width=435&lines=Hi,+I'm+Zendry+Fillah!;IT+Undergraduate;Web+Development+Enthusiast" alt="Typing SVG" />
-  </a>
-</h1>
+<!-- ==================== HEADER BANNER ==================== -->
+<div align="center">
+  <img src="./assets/header.svg" width="100%" alt="Zendry Fillah Animated Header" />
+</div>
 
 <p align="center">
   Hi there! 👋 I am an undergraduate IT student with a strong passion for <b>Web Development</b>. 
@@ -38,13 +37,46 @@
 
 <br/>
 
+---
+
 #### 📊 GitHub Stats
 
+<!-- ==================== GITHUB ANALYTICS ==================== -->
+<a id="github-analytics"></a>
+
+<h3 align="center">📊 GitHub Analytics</h3>
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZenFill&radius=16&theme=high-contrast&area=true&order=5&custom_title=My%20Contribution%20Graph&hide_border=true&hide_title=false" height="200" alt="activity-graph graph"  />
+
+  <!-- Streak Stats (Animated Entrance & Ring) -->
+  <img
+    src="https://streak-stats.demolab.com?user=ZenFill&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=79C0FF&sideLabels=8B949E&currStreakNum=F7F7F7&sideNums=F7F7F7&dates=8B949E&stroke=30363D&border_radius=12"
+    alt="GitHub Streak Stats"
+  />
+
+  <br /><br />
+
+  <!-- Activity Graph (Custom GitHub Dark Seamless Theme) -->
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=ZenFill&bg_color=0D1117&color=79C0FF&line=1F6FEB&point=F7F7F7&area=true&area_color=1F6FEB&hide_border=true&radius=12&custom_title=Contribution%20Activity"
+    width="95%"
+    alt="Contribution Activity Graph"
+  />
+
+  <br /><br />
+
+  <!-- Animated Pacman Contribution Graph (Continuous Motion) -->
+  <img
+    src="https://raw.githubusercontent.com/ZenFill/ZenFill/output/pacman-contribution-graph-dark.svg"
+    width="95%"
+    alt="Pacman Contribution Graph Dark"
+  />
+
 </div>
 
 <br/>
+
+---
 
 #### 🤝 Connect with Me
 
@@ -65,10 +97,7 @@
 
 <br/>
 
+<!-- ==================== FOOTER BANNER ==================== -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZenFill/ZenFill/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZenFill/ZenFill/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ZenFill/ZenFill/output/pacman-contribution-graph.svg">
-  </picture>
+  <img src="./assets/footer.svg" width="100%" alt="Animated Footer Wave" />
 </div>
