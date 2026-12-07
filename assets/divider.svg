@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 16" width="100%" role="img" aria-label="Animated Section Divider">
+  <defs>
+    
+    <linearGradient id="edge-fade-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="15%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="85%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <mask id="fade-mask">
+      <rect width="1200" height="16" fill="url(#edge-fade-grad)" />
+    </mask>
+
+    
+    <linearGradient id="base-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#30363D" stop-opacity="0.3" />
+      <stop offset="50%" stop-color="#1F6FEB" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0.3" />
+    </linearGradient>
+
+    
+    <linearGradient id="beam-core" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0" />
+      <stop offset="35%" stop-color="#1F6FEB" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#F7F7F7" stop-opacity="1" />
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="beam-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="soft-blur" x="-10%" y="-200%" width="120%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" />
+    </filter>
+  </defs>
+
+  <style>
+    .sweep-beam {
+      animation: light-sweep 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+
+    @keyframes light-sweep {
+      0% {
+        transform: translateX(0px);
+      }
+      100% {
+        transform: translateX(1560px);
+      }
+    }
+  </style>
+
+  <g mask="url(#fade-mask)">
+    
+    <rect x="0" y="7.5" width="1200" height="1" fill="url(#base-line)" />
+
+    
+    <g class="sweep-beam">
+      <rect x="-360" y="5.5" width="360" height="5" rx="2.5" fill="url(#beam-glow)" filter="url(#soft-blur)" />
+      <rect x="-320" y="7.2" width="280" height="1.6" rx="0.8" fill="url(#beam-core)" />
+    </g>
+  </g>
+</svg>
